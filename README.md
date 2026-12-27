@@ -2,6 +2,12 @@
 
 A small, privacy-conscious issue tracker for neighborhood maintenance and civic problems. Residents can record a problem, browse and search reports, and update progress as work is done.
 
+## Interface preview
+
+![Illustrative CivicFix desktop interface mockup](assets/civicfix-ui-mockup.svg)
+
+This image is a mockup of the app interface, not a live service. Reports are stored in the visitor's browser and are not shared with other people.
+
 ## Why this exists
 
 Small issues such as broken streetlights, overflowing bins, potholes, and damaged sidewalks are easy to lose in group chats. CivicFix gives a volunteer group, block association, or community meeting one simple place to organize them.

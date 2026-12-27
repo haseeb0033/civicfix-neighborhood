@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title description">
+  <title id="title">CivicFix interface mockup</title>
+  <desc id="description">A desktop neighborhood issue board with a report form, summary counts, filters, and example issue cards.</desc>
+  <defs>
+    <linearGradient id="background" x2="0" y2="1">
+      <stop stop-color="#f8faf7"/>
+      <stop offset="1" stop-color="#eef3ef"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="10" flood-color="#173a2b" flood-opacity=".07"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="26" fill="url(#background)"/>
+  <rect x="0" y="0" width="1200" height="72" rx="26" fill="#fff"/>
+  <path d="M0 72h1200" stroke="#e5ebe6"/>
+  <rect x="42" y="20" width="32" height="32" rx="10" fill="#146b52"/>
+  <path d="M63 28a9 9 0 1 0 0 16l-3.5-2.2a5 5 0 1 1 0-11.6z" fill="#fff"/>
+  <text x="86" y="43" fill="#1b3028" font-family="Arial,sans-serif" font-size="21" font-weight="700">CivicFix</text>
+  <text x="980" y="42" fill="#718078" font-family="Arial,sans-serif" font-size="13">Small fixes. Stronger neighborhoods.</text>
+  <text x="52" y="127" fill="#146b52" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">YOUR COMMUNITY, ORGANIZED</text>
+  <text x="52" y="177" fill="#1d3029" font-family="Arial,sans-serif" font-size="39" font-weight="700">Make local issues easier to fix.</text>
+  <text x="52" y="207" fill="#6b7973" font-family="Arial,sans-serif" font-size="15">One calm place to record neighborhood concerns and follow progress.</text>
+  <g filter="url(#shadow)">
+    <rect x="52" y="238" width="350" height="82" rx="13" fill="#fff" stroke="#e4e9e5"/>
+    <rect x="425" y="238" width="350" height="82" rx="13" fill="#fff" stroke="#e4e9e5"/>
+    <rect x="798" y="238" width="350" height="82" rx="13" fill="#fff" stroke="#e4e9e5"/>
+    <rect x="52" y="344" width="404" height="360" rx="14" fill="#fff" stroke="#e4e9e5"/>
+    <rect x="479" y="344" width="669" height="360" rx="14" fill="#fff" stroke="#e4e9e5"/>
+  </g>
+  <text x="76" y="273" fill="#73817c" font-family="Arial,sans-serif" font-size="13">Total reports</text>
+  <text x="76" y="303" fill="#203a30" font-family="Arial,sans-serif" font-size="25" font-weight="700">12</text>
+  <text x="449" y="273" fill="#73817c" font-family="Arial,sans-serif" font-size="13">Needs attention</text>
+  <text x="449" y="303" fill="#203a30" font-family="Arial,sans-serif" font-size="25" font-weight="700">8</text>
+  <text x="822" y="273" fill="#73817c" font-family="Arial,sans-serif" font-size="13">Resolved</text>
+  <text x="822" y="303" fill="#203a30" font-family="Arial,sans-serif" font-size="25" font-weight="700">4</text>
+  <text x="76" y="382" fill="#146b52" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">ADD TO THE LIST</text>
+  <text x="76" y="408" fill="#1b3028" font-family="Arial,sans-serif" font-size="19" font-weight="700">Report an issue</text>
+  <text x="76" y="444" fill="#394a43" font-family="Arial,sans-serif" font-size="12" font-weight="700">What needs fixing?</text>
+  <rect x="76" y="454" width="356" height="38" rx="7" fill="#fff" stroke="#dfe5e0"/>
+  <text x="89" y="478" fill="#8a9690" font-family="Arial,sans-serif" font-size="12">e.g. Streetlight out on Pine St</text>
+  <text x="76" y="521" fill="#394a43" font-family="Arial,sans-serif" font-size="12" font-weight="700">Category</text>
+  <rect x="76" y="531" width="199" height="38" rx="7" fill="#fff" stroke="#dfe5e0"/>
+  <text x="89" y="555" fill="#43574c" font-family="Arial,sans-serif" font-size="12">Lighting</text>
+  <text x="290" y="521" fill="#394a43" font-family="Arial,sans-serif" font-size="12" font-weight="700">Priority</text>
+  <rect x="290" y="531" width="142" height="38" rx="7" fill="#fff" stroke="#dfe5e0"/>
+  <text x="303" y="555" fill="#43574c" font-family="Arial,sans-serif" font-size="12">Normal</text>
+  <text x="76" y="598" fill="#394a43" font-family="Arial,sans-serif" font-size="12" font-weight="700">Location</text>
+  <rect x="76" y="608" width="356" height="38" rx="7" fill="#fff" stroke="#dfe5e0"/>
+  <text x="89" y="632" fill="#8a9690" font-family="Arial,sans-serif" font-size="12">Street, intersection, or public place</text>
+  <rect x="302" y="661" width="130" height="31" rx="7" fill="#146b52"/>
+  <text x="321" y="681" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="700">Add report  →</text>
+  <text x="505" y="382" fill="#146b52" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">COMMUNITY BOARD</text>
+  <text x="505" y="408" fill="#1b3028" font-family="Arial,sans-serif" font-size="19" font-weight="700">Issues to follow</text>
+  <rect x="505" y="425" width="272" height="34" rx="7" fill="#fff" stroke="#dfe5e0"/>
+  <text x="519" y="447" fill="#849089" font-family="Arial,sans-serif" font-size="12">⌕  Search reports…</text>
+  <rect x="790" y="425" width="145" height="34" rx="7" fill="#fff" stroke="#dfe5e0"/>
+  <text x="803" y="447" fill="#53645b" font-family="Arial,sans-serif" font-size="11">All statuses  ▾</text>
+  <rect x="945" y="425" width="179" height="34" rx="7" fill="#fff" stroke="#dfe5e0"/>
+  <text x="958" y="447" fill="#53645b" font-family="Arial,sans-serif" font-size="11">All categories  ▾</text>
+  <rect x="505" y="477" width="619" height="91" rx="9" fill="#fff" stroke="#e4e9e5"/>
+  <text x="523" y="503" fill="#25382f" font-family="Arial,sans-serif" font-size="14" font-weight="700">Pothole near the library entrance</text>
+  <rect x="1031" y="489" width="72" height="21" rx="5" fill="#f0f4f1"/>
+  <text x="1045" y="504" fill="#62766b" font-family="Arial,sans-serif" font-size="9" font-weight="700">NORMAL</text>
+  <text x="523" y="525" fill="#718078" font-family="Arial,sans-serif" font-size="11">Roads &amp; sidewalks  ·  4th Ave &amp; Oak St  ·  Dec 12</text>
+  <circle cx="529" cy="547" r="4" fill="#c78d36"/>
+  <text x="540" y="551" fill="#53645b" font-family="Arial,sans-serif" font-size="11">Open</text>
+  <text x="1071" y="551" fill="#8b716d" font-family="Arial,sans-serif" font-size="11">Remove</text>
+  <rect x="505" y="581" width="619" height="91" rx="9" fill="#fff" stroke="#e4e9e5"/>
+  <text x="523" y="607" fill="#25382f" font-family="Arial,sans-serif" font-size="14" font-weight="700">Streetlight out on Pine Street</text>
+  <rect x="1015" y="593" width="88" height="21" rx="5" fill="#fff2e8"/>
+  <text x="1027" y="608" fill="#a15331" font-family="Arial,sans-serif" font-size="9" font-weight="700">HIGH PRIORITY</text>
+  <text x="523" y="629" fill="#718078" font-family="Arial,sans-serif" font-size="11">Lighting  ·  Pine St near the park  ·  Dec 10</text>
+  <circle cx="529" cy="651" r="4" fill="#437fa6"/>
+  <text x="540" y="655" fill="#53645b" font-family="Arial,sans-serif" font-size="11">In progress</text>
+  <text x="1071" y="655" fill="#8b716d" font-family="Arial,sans-serif" font-size="11">Remove</text>
+  <text x="52" y="737" fill="#7f8b84" font-family="Arial,sans-serif" font-size="11">Illustrative interface mockup · Reports in the app are stored only in this browser.</text>
+</svg>
