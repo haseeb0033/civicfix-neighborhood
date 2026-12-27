@@ -44,11 +44,12 @@ A shared community deployment would need a secure backend, authentication/author
 - `index.html` — accessible app structure.
 - `styles.css` — responsive visual design.
 - `app.js` — validation, rendering, local persistence, filtering, and export.
-- `.github/workflows/pages.yml` — optional GitHub Pages deployment workflow.
+- `favicon.svg` — local browser icon.
+- `.github/workflows/pages.yml` — manually triggered GitHub Pages deployment workflow.
 
 ## Deploy with GitHub Pages
 
-This repository includes a workflow that publishes the static site to GitHub Pages when changes are pushed to `main`. In the repository settings, enable **Pages** and select **GitHub Actions** as the build and deployment source. The workflow publishes the repository root. Until Pages is enabled, run locally using the instructions above.
+The repository includes a manually triggered GitHub Pages deployment workflow. Before using it, enable **Pages** in repository settings and select **GitHub Actions** as the deployment source, then run **Deploy static site to GitHub Pages** from the Actions tab. The workflow publishes the repository root. The Pages site was not enabled when this project was checked, so the workflow cannot deploy until that setup is completed. Check your account's Pages eligibility and site visibility settings first; Pages can make the site publicly accessible. Reports entered in CivicFix stay in each visitor's browser and are not shared by the hosted site.
 
 ## Verify manually
 
