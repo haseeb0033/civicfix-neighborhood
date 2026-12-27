@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="A simple neighborhood issue tracker for reporting and following local maintenance problems.">
+  <title>CivicFix — Neighborhood issue tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CivicFix home"><span class="brand-mark" aria-hidden="true">C</span> CivicFix</a>
+    <span class="topbar-note">Small fixes. Stronger neighborhoods.</span>
+  </header>
+
+  <main id="home" class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR COMMUNITY, ORGANIZED</p>
+      <h1 id="page-title">Make local issues<br class="desktop-break"> easier to fix.</h1>
+      <p class="intro-copy">Keep track of neighborhood maintenance concerns and the progress being made on them.</p>
+    </section>
+
+    <section class="stats" aria-label="Report summary">
+      <article class="stat-card"><span class="stat-label">Total reports</span><strong id="total-count" class="stat-value">0</strong></article>
+      <article class="stat-card"><span class="stat-label">Needs attention</span><strong id="active-count" class="stat-value">0</strong></article>
+      <article class="stat-card"><span class="stat-label">Resolved</span><strong id="resolved-count" class="stat-value">0</strong></article>
+    </section>
+
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+    <div class="workspace">
+      <section class="panel form-panel" aria-labelledby="new-report-title">
+        <div class="panel-heading">
+          <div><p class="eyebrow">ADD TO THE LIST</p><h2 id="new-report-title">Report an issue</h2></div>
+          <span class="heading-icon" aria-hidden="true">＋</span>
+        </div>
+        <form id="report-form">
+          <label for="title">What needs fixing? <span class="required">*</span></label>
+          <input id="title" name="title" maxlength="90" required placeholder="e.g. Streetlight out on Pine St">
+
+          <div class="form-row">
+            <div>
+              <label for="category">Category <span class="required">*</span></label>
+              <select id="category" name="category" required>
+                <option value="">Choose one</option>
+                <option>Roads &amp; sidewalks</option>
+                <option>Lighting</option>
+                <option>Waste &amp; cleanliness</option>
+                <option>Parks &amp; trees</option>
+                <option>Water &amp; drainage</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="priority">Priority</label>
+              <select id="priority" name="priority">
+                <option value="normal">Normal</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="location">Location <span class="required">*</span></label>
+          <input id="location" name="location" maxlength="120" required placeholder="Street, intersection, or public place">
+
+          <label for="description">Details <span class="optional">(optional)</span></label>
+          <textarea id="description" name="description" rows="4" maxlength="600" placeholder="What did you notice? Avoid personal or sensitive information."></textarea>
+          <div class="form-footer"><span class="privacy-note">Saved only in this browser.</span><button class="button button-primary" type="submit">Add report <span aria-hidden="true">→</span></button></div>
+        </form>
+      </section>
+
+      <section class="panel reports-panel" aria-labelledby="reports-title">
+        <div class="panel-heading reports-heading">
+          <div><p class="eyebrow">COMMUNITY BOARD</p><h2 id="reports-title">Issues to follow</h2></div>
+          <button id="export-button" class="button button-quiet" type="button" title="Download a JSON backup">Export backup</button>
+        </div>
+        <div class="filters">
+          <label class="search-wrap" for="search"><span class="visually-hidden">Search reports</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search reports…"></label>
+          <label class="visually-hidden" for="status-filter">Filter by status</label>
+          <select id="status-filter" aria-label="Filter by status">
+            <option value="all">All statuses</option><option value="open">Open</option><option value="in-progress">In progress</option><option value="resolved">Resolved</option>
+          </select>
+          <label class="visually-hidden" for="category-filter">Filter by category</label>
+          <select id="category-filter" aria-label="Filter by category">
+            <option value="all">All categories</option><option>Roads &amp; sidewalks</option><option>Lighting</option><option>Waste &amp; cleanliness</option><option>Parks &amp; trees</option><option>Water &amp; drainage</option><option>Other</option>
+          </select>
+        </div>
+        <div id="report-list" class="report-list" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state" hidden><span class="empty-icon" aria-hidden="true">◎</span><strong>No reports here yet</strong><span>Add an issue, or adjust your filters to see more.</span></p>
+        <p class="data-note"><span aria-hidden="true">ⓘ</span> This board is private to this browser. It is not connected to city services.</p>
+      </section>
+    </div>
+    <footer><span>CivicFix is a community organizing prototype, not an emergency service.</span><span>Made for neighbors, by neighbors.</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Local editor and operating-system files
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Local test and browser artifacts
+coverage/
+playwright-report/
