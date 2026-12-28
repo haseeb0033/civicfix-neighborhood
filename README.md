@@ -24,13 +24,15 @@ Small issues such as broken streetlights, overflowing bins, potholes, and damage
 
 ## Run locally
 
-No build step or dependencies are required. Open `index.html` in a modern browser, or serve this directory with any static file server. For example:
+No build step or dependencies are required. Install Git (or download the repository ZIP), a modern browser, and optionally Python 3 for a local static server. Clone or extract the repository and open `index.html` in a modern browser, or run from its root:
 
 ```sh
+git clone https://github.com/haseeb0033/civicfix-neighborhood.git
+cd civicfix-neighborhood
 python3 -m http.server 8000
 ```
 
-Then visit <http://localhost:8000>.
+Then visit <http://localhost:8000>. On Windows, substitute `py -3` for `python3`. Stop the server with Ctrl+C. Use a clean browser profile or a different local origin to try the sample without modifying existing reports. No account, app installation or API key is needed.
 
 ## Use it
 
@@ -38,6 +40,29 @@ Then visit <http://localhost:8000>.
 2. Use search and the status/category filters to find reports.
 3. Change a report's status when its progress changes, or remove a duplicate/out-of-scope report.
 4. Select **Export backup** periodically to save a JSON copy.
+
+## Expected results: synthetic smoke test
+
+Use the fictional example below; do not submit actual private locations or personal details for a demo.
+
+| Field | Sample input |
+| --- | --- |
+| What needs fixing? | Streetlight out near Demo Park |
+| Category | Lighting |
+| Priority | Normal |
+| Location | Fictional Demo Park entrance |
+| Details | Lamp did not turn on during the test scenario. |
+
+| Step | Expected on a fresh browser |
+| --- | --- |
+| Open the board | Total reports 0, Needs attention 0, Resolved 0. |
+| Add the example report | One Open report; counts 1, 1, 0. |
+| Search for `Demo Park` | Only matching reports remain; clear the search to restore the list. |
+| Set the report status to Resolved | Counts 1, 0, 1; reload preserves it in the same browser. |
+| Export backup | JSON download containing the report, ID, timestamp, status and entered fields; the app does not currently provide a restore/import action. |
+| Remove the report | Counts return to 0, 0, 0; the previously exported file remains unchanged. |
+
+These are source-derived expected outcomes for one fictional record, not collected field reports or a completed municipal request. The mockup illustrates layout and uses different example counts.
 
 ## Data, privacy, and limitations
 
