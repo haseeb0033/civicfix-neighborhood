@@ -1,5 +1,11 @@
 # CivicFix
 
+## Live demo
+
+[Open the live demo](https://haseeb0033.github.io/civicfix-neighborhood/)
+
+Actual browser-local issue tracker. Creating, resolving and deleting a fictional report was verified. The board does not send reports to city services.
+
 A small, privacy-conscious issue tracker for neighborhood maintenance and civic problems. Residents can record a problem, browse and search reports, and update progress as work is done.
 
 ## Interface preview
@@ -80,7 +86,7 @@ A shared community deployment would need a secure backend, authentication/author
 
 ## Deploy with GitHub Pages
 
-The repository includes a manually triggered GitHub Pages deployment workflow. Before using it, enable **Pages** in repository settings and select **GitHub Actions** as the deployment source, then run **Deploy static site to GitHub Pages** from the Actions tab. The workflow publishes the repository root. The Pages site was not enabled when this project was checked, so the workflow cannot deploy until that setup is completed. Check your account's Pages eligibility and site visibility settings first; Pages can make the site publicly accessible. Reports entered in CivicFix stay in each visitor's browser and are not shared by the hosted site.
+The repository includes a manually triggered GitHub Pages deployment workflow. Before using it, enable **Pages** in repository settings and select **GitHub Actions** as the deployment source, then run **Deploy static site to GitHub Pages** from the Actions tab. The workflow publishes the repository root. The public demonstration is deployed directly from the main branch root; the workflow is optional. Reports entered in CivicFix stay in each visitor's browser and are not shared by the hosted site.
 
 ## Verify manually
 
